@@ -16,7 +16,7 @@
 
 ## 👩‍💻 Professional Summary
 
-Senior Quality Analyst with **8+ years of experience in Software Quality Assurance**, 
+Senior Quality Analyst with **9+ years of experience in Software Quality Assurance**, 
 with strong expertise in **Functional Testing** and the **BFS / Capital Markets domain**.
 
 Experienced across **Functional, Regression, Integration, End-to-End, API and Database Testing**, 
