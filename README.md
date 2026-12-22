@@ -2,7 +2,7 @@
 
 ### Senior Quality Analyst | QA Automation Engineer
 
-**8+ Years in Software Quality Assurance | BFS / Capital Markets**
+**9+ Years in Software Quality Assurance | BFS / Capital Markets**
 
 📍 Coimbatore, Tamil Nadu, India
 
